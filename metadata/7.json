@@ -1,0 +1,32 @@
+{
+  "name": "Suburban Family Home",
+  "description": "Perfect family home in quiet suburban neighborhood. Great schools, parks, and community amenities nearby.",
+  "image": "https://ipfs.io/ipfs/QmQVcpsjrA6cr1iJjZAodYwmPekYgbnXGo4DFubJiLc2EB/7.jpg",
+  "attributes": [
+    {
+      "trait_type": "Price",
+      "value": "18"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Single Family"
+    },
+    {
+      "trait_type": "Bedrooms",
+      "value": "3"
+    },
+    {
+      "trait_type": "Bathrooms",
+      "value": "2"
+    },
+    {
+      "trait_type": "Square Feet",
+      "value": "1800"
+    },
+    {
+      "trait_type": "Year Built",
+      "value": "2015"
+    }
+  ],
+  "address": "654 Maple Street, Suburbia, SB 98765"
+}

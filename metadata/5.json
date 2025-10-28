@@ -1,0 +1,32 @@
+{
+  "name": "Commercial Office Building",
+  "description": "Prime commercial real estate in the business district. Modern office building with excellent visibility and high foot traffic.",
+  "image": "https://ipfs.io/ipfs/QmQVcpsjrA6cr1iJjZAodYwmPekYgbnXGo4DFubJiLc2EB/5.jpg",
+  "attributes": [
+    {
+      "trait_type": "Price",
+      "value": "8"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Commercial Land"
+    },
+    {
+      "trait_type": "Bedrooms",
+      "value": "0"
+    },
+    {
+      "trait_type": "Bathrooms",
+      "value": "0"
+    },
+    {
+      "trait_type": "Square Feet",
+      "value": "5000"
+    },
+    {
+      "trait_type": "Year Built",
+      "value": "N/A"
+    }
+  ],
+  "address": "789 Business Blvd, Commerce City, CC 67890"
+}

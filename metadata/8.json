@@ -1,0 +1,32 @@
+{
+  "name": "Development Land Parcel",
+  "description": "Prime development land with excellent potential. Zoned for mixed-use development with city approval.",
+  "image": "https://ipfs.io/ipfs/QmQVcpsjrA6cr1iJjZAodYwmPekYgbnXGo4DFubJiLc2EB/8.jpg",
+  "attributes": [
+    {
+      "trait_type": "Price",
+      "value": "12"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Development Land"
+    },
+    {
+      "trait_type": "Bedrooms",
+      "value": "0"
+    },
+    {
+      "trait_type": "Bathrooms",
+      "value": "0"
+    },
+    {
+      "trait_type": "Square Feet",
+      "value": "10000"
+    },
+    {
+      "trait_type": "Year Built",
+      "value": "N/A"
+    }
+  ],
+  "address": "987 Development Way, Growth City, GC 13579"
+}

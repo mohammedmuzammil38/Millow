@@ -1,0 +1,32 @@
+{
+  "name": "Luxury Retail Space",
+  "description": "Premium retail space in high-traffic shopping district. Perfect for flagship stores or high-end boutiques.",
+  "image": "https://ipfs.io/ipfs/QmQVcpsjrA6cr1iJjZAodYwmPekYgbnXGo4DFubJiLc2EB/6.jpg",
+  "attributes": [
+    {
+      "trait_type": "Price",
+      "value": "35"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Commercial"
+    },
+    {
+      "trait_type": "Bedrooms",
+      "value": "0"
+    },
+    {
+      "trait_type": "Bathrooms",
+      "value": "2"
+    },
+    {
+      "trait_type": "Square Feet",
+      "value": "3000"
+    },
+    {
+      "trait_type": "Year Built",
+      "value": "2018"
+    }
+  ],
+  "address": "321 Shopping Plaza, Retail District, RD 54321"
+}
